@@ -7,5 +7,5 @@ def get_even_numbers(numbers):
 
 
 # მაგალითი:
-result = get_even_numbers([1, 2, 3, 4, 5, 6])
+result = get_even_numbers([1, 2, 3, 4, 5, 6, 7, 8, 9])
 print(result)  # [2, 4, 6]
