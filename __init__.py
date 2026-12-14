@@ -1,37 +1,8 @@
-def calculator():
-    print("--- ბიუჯეტის და ხარჯების კალკულატორი ---")
-    budget = float(input("შეიყვანე ბიუჯეტი: "))
-    expenses = []
-
-    while True:
-        item = input("შეიყვანე ხარჯი (ან 'stop' დასასრულებლად): ")
-        if item.lower() == "stop":
-            break
-        try:
-            amount = float(item)
-            expenses.append(amount)
-        except ValueError:
-            print("გთხოვ, შეიყვანე სწორი რიცხვი ან 'stop'.")
-
-    total_spent = sum(expenses)
-    remaining = budget - total_spent
-
-    print("\n--- შეჯამება ---")
-    print("ბიუჯეტი:", budget)
-    print("სულ დახარჯული:", total_spent)
-
-    if len(expenses) > 0:
-        max_expense = max(expenses)
-        print("ყველაზე დიდი ხარჯი:", max_expense)
-    else:
-        print("ხარჯები არ დაფიქსირებულა.")
-
-    if remaining < 0:
-        print("გადააჭარბე ბიუჯეტს! დეფიციტი:", abs(remaining))
-    elif remaining == 0:
-        print("ბიუჯეტი ზუსტად ამოიწურა.")
-    else:
-        print("დარჩენილი ბიუჯეტი:", remaining)
+items = [1, 2, 3]
+    for i in range(len(items) - 1, -1, -1):
+        reversed_items.append(items[i])
+    return reversed_items
 
 
-calculator()
+result = reverse_list([10, 20, 30])
+print(result)  # [30, 20, 10]
