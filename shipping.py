@@ -5,3 +5,4 @@ response = requests.get(url)
 
 print("სტატუს კოდი:", response.status_code)
 print("მიღებული მონაცემი:", response.json())
+print('ტატო შენ საუკეთესო  ხარ'
