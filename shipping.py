@@ -1,11 +1,7 @@
-def get_even_numbers(numbers):
-    even_numbers = []
-    for num in numbers:
-        if num % 2 == 0:
-            even_numbers.append(num)
-    return even_numbers
+import requests
 
+url = "https://jsonplaceholder.typicode.com/posts/1"
+response = requests.get(url)
 
-# მაგალითი:
-result = get_even_numbers([1, 2, 3, 4, 5, 6, 7, 8, 9])
-print(result)  # [2, 4, 6]
+print("სტატუს კოდი:", response.status_code)
+print("მიღებული მონაცემი:", response.json())
