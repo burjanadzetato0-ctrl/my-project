@@ -1,8 +1,12 @@
-import requests
+def A_B_F_scores(numbers):
+    if numbers >= 90:
+        return 'A'
+    elif 89 >= numbers >= 80:
+        return 'B'
+    else:
+        return 'F'
 
-url = "https://jsonplaceholder.typicode.com/posts/1"
-response = requests.get(url)
+user = int(input('Enter, what is you exam number? : '))
 
-print("სტატუს კოდი:", response.status_code)
-print("მიღებული მონაცემი:", response.json())
-print('ტატო შენ საუკეთესო  ხარ'
+result = A_B_F_scores(user)
+print(f'tqveni shedegia {result}')
