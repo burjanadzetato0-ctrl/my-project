@@ -1,12 +1,13 @@
-def A_B_F_scores(numbers):
-    if numbers >= 90:
-        return 'A'
-    elif 89 >= numbers >= 80:
-        return 'B'
-    else:
-        return 'F'
+import requests
 
-user = int(input('Enter, what is you exam number? : '))
+url = "https://jsonplaceholder.typicode.com/posts/5"
+payload = {
+    "title": "foo",
+    "body": "bar",
+    "userId": 1
+}
 
-result = A_B_F_scores(user)
-print(f'tqveni shedegia {result}')
+response = requests.put(url, json=payload)
+
+print("Status Code:", response.status_code)
+print("Response JSON:", response.json())
