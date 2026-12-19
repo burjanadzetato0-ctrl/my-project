@@ -1,7 +1,10 @@
 import requests
 
 url = "https://jsonplaceholder.typicode.com/posts/1"
-response = requests.get(url)
-
-print("სტატუს კოდი:", response.status_code)
-print("მიღებული მონაცემი:", response.json())
+response = requests.get(url)print("Status Code:", response.status_code)
+print("Response JSON:", response.json())
+print("Status Code:", response.status_code)
+print("Response JSON:", response.json())print("Status Code:", response.status_code)
+print("Response JSON:", response.json())
+print("Status Code:", response.status_code)
+print("Response JSON:", response.json())
